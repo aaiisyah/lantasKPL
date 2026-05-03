@@ -1,0 +1,261 @@
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.exe
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.deps.json
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.runtimeconfig.json
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.pdb
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\iTextSharp.NetCore.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.BarCodes.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Charting.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Cryptography.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Quality.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Shared.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Snippets.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.System.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.Shared.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.AssemblyReference.cache
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.AssemblyInfoInputs.cache
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.AssemblyInfo.cs
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.Up2Date
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\obj\Debug\net8.0\refint\Laskar.CLI.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.pdb
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.genruntimeconfig.cache
+C:\Users\hp\Documents\LaskarApp\Laskar.CLI\obj\Debug\net8.0\ref\Laskar.CLI.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.exe
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.deps.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.runtimeconfig.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Cryptography.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Shared.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.System.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.Shared.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.Shared.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.AssemblyReference.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.GeneratedMSBuildEditorConfig.editorconfig
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.AssemblyInfoInputs.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.AssemblyInfo.cs
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.CoreCompileInputs.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.Up2Date
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\obj\Debug\net8.0\refint\Laskar.CLI.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.genruntimeconfig.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\obj\Debug\net8.0\ref\Laskar.CLI.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\itextsharp.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp-gdi.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.BarCodes-gdi.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Charting-gdi.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Quality-gdi.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Snippets-gdi.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Private.Windows.Core.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.exe
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.deps.json
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.runtimeconfig.json
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.pdb
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\itextsharp.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp-gdi.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.BarCodes-gdi.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Charting-gdi.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Cryptography.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Quality-gdi.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Shared.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Snippets-gdi.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.System.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Private.Windows.Core.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.Shared.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.AssemblyReference.cache
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.Up2Date
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\refint\Laskar.CLI.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.pdb
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\ref\Laskar.CLI.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.exe
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.deps.json
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.runtimeconfig.json
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.pdb
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\itextsharp.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp-gdi.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.BarCodes-gdi.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Charting-gdi.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Cryptography.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Quality-gdi.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Shared.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Snippets-gdi.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.System.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Private.Windows.Core.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.Shared.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.AssemblyReference.cache
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.Up2Date
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\refint\Laskar.CLI.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.pdb
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.CLI\obj\Debug\net8.0\ref\Laskar.CLI.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.exe
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.deps.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.runtimeconfig.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\itextsharp.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp-gdi.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.BarCodes-gdi.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Charting-gdi.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Cryptography.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Quality-gdi.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Shared.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Snippets-gdi.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.System.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Private.Windows.Core.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.Shared.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\bin\Debug\net8.0\Laskar.Shared.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.AssemblyReference.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.GeneratedMSBuildEditorConfig.editorconfig
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.AssemblyInfoInputs.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.AssemblyInfo.cs
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.CoreCompileInputs.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.Up2Date
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\obj\Debug\net8.0\refint\Laskar.CLI.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.genruntimeconfig.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.CLI\obj\Debug\net8.0\ref\Laskar.CLI.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.exe
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.deps.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.runtimeconfig.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Laskar.CLI.pdb
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\itextsharp.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\PdfSharp-gdi.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\PdfSharp.BarCodes-gdi.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Charting-gdi.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Cryptography.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Quality-gdi.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Shared.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\PdfSharp.Snippets-gdi.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\PdfSharp.System.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\System.Private.Windows.Core.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Laskar.Shared.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\bin\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.AssemblyReference.cache
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.AssemblyInfoInputs.cache
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.AssemblyInfo.cs
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.CoreCompileInputs.cache
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.csproj.Up2Date
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\obj\Debug\net8.0\refint\Laskar.CLI.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.pdb
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\obj\Debug\net8.0\Laskar.CLI.genruntimeconfig.cache
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.CLI\obj\Debug\net8.0\ref\Laskar.CLI.dll

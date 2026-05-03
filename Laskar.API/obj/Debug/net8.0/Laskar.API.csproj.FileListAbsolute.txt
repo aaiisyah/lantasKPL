@@ -1,0 +1,232 @@
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.AssemblyReference.cache
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.AssemblyInfoInputs.cache
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.AssemblyInfo.cs
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\hp\Documents\LaskarApp\Laskar.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\hp\Documents\LaskarApp\Laskar.API\bin\Debug\net8.0\appsettings.json
+C:\Users\hp\Documents\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.staticwebassets.endpoints.json
+C:\Users\hp\Documents\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.exe
+C:\Users\hp\Documents\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.deps.json
+C:\Users\hp\Documents\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.runtimeconfig.json
+C:\Users\hp\Documents\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.pdb
+C:\Users\hp\Documents\LaskarApp\Laskar.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.Shared.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\scopedcss\bundle\Laskar.API.styles.css
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.Laskar.API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.Laskar.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.build.Laskar.API.props
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Laskar.API.props
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Laskar.API.props
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.Up2Date
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\refint\Laskar.API.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.pdb
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.genruntimeconfig.cache
+C:\Users\hp\Documents\LaskarApp\Laskar.API\obj\Debug\net8.0\ref\Laskar.API.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\bin\Debug\net8.0\appsettings.Development.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\bin\Debug\net8.0\appsettings.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.staticwebassets.endpoints.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.exe
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.deps.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.runtimeconfig.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.Shared.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.Shared.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.AssemblyReference.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.AssemblyInfoInputs.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.AssemblyInfo.cs
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.CoreCompileInputs.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.MvcApplicationPartsAssemblyInfo.cs
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.MvcApplicationPartsAssemblyInfo.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\scopedcss\bundle\Laskar.API.styles.css
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.build.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.development.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.Laskar.API.Microsoft.AspNetCore.StaticWebAssets.props
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.Laskar.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.build.Laskar.API.props
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Laskar.API.props
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Laskar.API.props
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.pack.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.Up2Date
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\refint\Laskar.API.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.genruntimeconfig.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.API\obj\Debug\net8.0\ref\Laskar.API.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\appsettings.json
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\config.json
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.staticwebassets.endpoints.json
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.exe
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.deps.json
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.runtimeconfig.json
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.pdb
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.Shared.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.AssemblyReference.cache
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\scopedcss\bundle\Laskar.API.styles.css
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.Laskar.API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.Laskar.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.build.Laskar.API.props
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Laskar.API.props
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Laskar.API.props
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.Up2Date
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\refint\Laskar.API.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.pdb
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\ref\Laskar.API.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\appsettings.json
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\config.json
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.staticwebassets.endpoints.json
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.exe
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.deps.json
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.runtimeconfig.json
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.pdb
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.Shared.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.AssemblyReference.cache
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\scopedcss\bundle\Laskar.API.styles.css
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.Laskar.API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.Laskar.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.build.Laskar.API.props
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Laskar.API.props
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Laskar.API.props
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.Up2Date
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\refint\Laskar.API.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.pdb
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.API\obj\Debug\net8.0\ref\Laskar.API.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\appsettings.Development.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\appsettings.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\config.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.staticwebassets.endpoints.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.exe
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.deps.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.runtimeconfig.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.API.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.Shared.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\bin\Debug\net8.0\Laskar.Shared.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.AssemblyReference.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.AssemblyInfoInputs.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.AssemblyInfo.cs
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.CoreCompileInputs.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.MvcApplicationPartsAssemblyInfo.cs
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.MvcApplicationPartsAssemblyInfo.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\scopedcss\bundle\Laskar.API.styles.css
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.build.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.development.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.Laskar.API.Microsoft.AspNetCore.StaticWebAssets.props
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.Laskar.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.build.Laskar.API.props
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Laskar.API.props
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Laskar.API.props
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.pack.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.Up2Date
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\refint\Laskar.API.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\Laskar.API.genruntimeconfig.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.API\obj\Debug\net8.0\ref\Laskar.API.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\appsettings.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\config.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\Laskar.API.staticwebassets.endpoints.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\Laskar.API.exe
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\Laskar.API.deps.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\Laskar.API.runtimeconfig.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\Laskar.API.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\Laskar.API.pdb
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\Laskar.Shared.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\bin\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.AssemblyReference.cache
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\Laskar.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\Laskar.API.AssemblyInfoInputs.cache
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\Laskar.API.AssemblyInfo.cs
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.CoreCompileInputs.cache
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\Laskar.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\Laskar.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\scopedcss\bundle\Laskar.API.styles.css
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\Laskar.API.csproj.Up2Date
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\Laskar.API.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\refint\Laskar.API.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\Laskar.API.pdb
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\Laskar.API.genruntimeconfig.cache
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.API\obj\Debug\net8.0\ref\Laskar.API.dll

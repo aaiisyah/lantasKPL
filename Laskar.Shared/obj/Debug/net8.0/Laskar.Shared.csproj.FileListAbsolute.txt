@@ -1,0 +1,66 @@
+C:\Users\hp\Documents\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.deps.json
+C:\Users\hp\Documents\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\hp\Documents\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Documents\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.AssemblyInfoInputs.cache
+C:\Users\hp\Documents\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.AssemblyInfo.cs
+C:\Users\hp\Documents\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.Shared\obj\Debug\net8.0\refint\Laskar.Shared.dll
+C:\Users\hp\Documents\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\hp\Documents\LaskarApp\Laskar.Shared\obj\Debug\net8.0\ref\Laskar.Shared.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.deps.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.AssemblyInfoInputs.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.AssemblyInfo.cs
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.csproj.CoreCompileInputs.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.Shared\obj\Debug\net8.0\refint\Laskar.Shared.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarApp\Laskar.Shared\obj\Debug\net8.0\ref\Laskar.Shared.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.deps.json
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\refint\Laskar.Shared.dll
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\hp\OneDrive\Documents\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\ref\Laskar.Shared.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.deps.json
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\refint\Laskar.Shared.dll
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\hp\OneDrive\Documents\LaskarAppVer1\LaskarApp (1)\LaskarApp\Laskar.Shared\obj\Debug\net8.0\ref\Laskar.Shared.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.deps.json
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.AssemblyInfoInputs.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.AssemblyInfo.cs
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.csproj.CoreCompileInputs.cache
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.Shared\obj\Debug\net8.0\refint\Laskar.Shared.dll
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.pdb
+D:\! SEMESTER 4\Kontruksi Perangkat Lunak\LaskarAppVer3.0\LaskarApp\Laskar.Shared\obj\Debug\net8.0\ref\Laskar.Shared.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.deps.json
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.Shared\bin\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.AssemblyInfoInputs.cache
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.AssemblyInfo.cs
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.csproj.CoreCompileInputs.cache
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.Shared\obj\Debug\net8.0\refint\Laskar.Shared.dll
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.Shared\obj\Debug\net8.0\Laskar.Shared.pdb
+C:\Users\aiskr\Downloads\laskarKPL-main (1)\laskarKPL-main\Laskar.Shared\obj\Debug\net8.0\ref\Laskar.Shared.dll

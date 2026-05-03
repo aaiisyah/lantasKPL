@@ -1,0 +1,6 @@
+﻿namespace Laskar.API.Service
+{
+    public class ManajemenAkunGuru
+    {
+    }
+}

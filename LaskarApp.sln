@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Laskar.API", "Laskar.API\Laskar.API.csproj", "{D9E23B28-E473-4870-A51B-6FA0669CA058}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Laskar.Shared", "Laskar.Shared\Laskar.Shared.csproj", "{B7752624-0A4C-4E41-9962-656B65E668EE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Laskar.CLI", "Laskar.CLI\Laskar.CLI.csproj", "{2468D3C6-5342-413C-95F8-D7B782A8BBD7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LaskarGUI", "LaskarGUI\LaskarGUI.csproj", "{C7D70410-DC4B-439F-8BD0-FA5FD1D2DF5D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D9E23B28-E473-4870-A51B-6FA0669CA058}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9E23B28-E473-4870-A51B-6FA0669CA058}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9E23B28-E473-4870-A51B-6FA0669CA058}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9E23B28-E473-4870-A51B-6FA0669CA058}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7752624-0A4C-4E41-9962-656B65E668EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7752624-0A4C-4E41-9962-656B65E668EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7752624-0A4C-4E41-9962-656B65E668EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7752624-0A4C-4E41-9962-656B65E668EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2468D3C6-5342-413C-95F8-D7B782A8BBD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2468D3C6-5342-413C-95F8-D7B782A8BBD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2468D3C6-5342-413C-95F8-D7B782A8BBD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2468D3C6-5342-413C-95F8-D7B782A8BBD7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7D70410-DC4B-439F-8BD0-FA5FD1D2DF5D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7D70410-DC4B-439F-8BD0-FA5FD1D2DF5D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7D70410-DC4B-439F-8BD0-FA5FD1D2DF5D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7D70410-DC4B-439F-8BD0-FA5FD1D2DF5D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {934EEAB5-037C-45E0-AF0A-C46E67D22AA9}
+	EndGlobalSection
+EndGlobal
